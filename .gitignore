@@ -1,0 +1,24 @@
+# Log files
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# TLS certificates and private keys
+*.key
+*.crt
+*.pem
+
+# Temporary files
+response
+
+# IDE settings
+.vscode/
