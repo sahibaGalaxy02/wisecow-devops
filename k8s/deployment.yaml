@@ -21,9 +21,8 @@ spec:
     spec:
       containers:
         - name: wisecow
-          image: wisecow:v1
-          imagePullPolicy: IfNotPresent
-
+          image: ghcr.io/sahibagalaxy02/wisecow-devops:latest
+          imagePullPolicy: Always
           ports:
             - containerPort: 4499
 
